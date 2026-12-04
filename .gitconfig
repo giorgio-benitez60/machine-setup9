@@ -1,0 +1,6 @@
+[user]
+	name = Giorgio Benitez
+	email = giorgio-benitez60@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
